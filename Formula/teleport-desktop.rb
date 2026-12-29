@@ -1,8 +1,8 @@
 class TeleportDesktop < Formula
   desc "Remote desktop host and client over Media over QUIC"
   homepage "https://github.com/ejb1123/teleport"
-  url "https://github.com/ejb1123/teleport/releases/download/v0.6.1/teleport-0.6.1-x86_64-linux.tar.gz"
-  sha256 "2de56e7edaffe0908dffae2ea1258321c02bcbf4fac06af6e726840ad0cfc0c3"
+  url "https://github.com/ejb1123/teleport/releases/download/v0.10.0/teleport-0.10.0-x86_64-linux.tar.gz"
+  sha256 "faa3721b419d19ff1b824d82f09e5aedb995e34cce37dd97644b25e799f51936"
   license :cannot_represent
 
   livecheck do

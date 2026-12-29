@@ -1,9 +1,9 @@
 cask "teleport-desktop" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.7.0"
-  sha256 arm:   "e4f2e43fd5c6af2feb7893d45a3d88974db78d89c1c89a016956e322ba60ee7c",
-         intel: "82ba925e6ddd925f8d234fe4c953e77324d9a7179ad492c9898342db3f544878"
+  version "0.10.0"
+  sha256 arm:   "ec9b44f5d1e809690ad6de23e61a6b04d95df07a10e79ecb270a87a4ea8778fa",
+         intel: "5ddb1e988de1d7ce2cae90367f1956e1f63d1ad6b74a4043187520c6da263c25"
 
   url "https://github.com/ejb1123/teleport/releases/download/v#{version}/Teleport-#{version}-#{arch}.dmg"
   name "Teleport"
