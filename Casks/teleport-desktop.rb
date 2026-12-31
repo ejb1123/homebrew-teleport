@@ -1,9 +1,9 @@
 cask "teleport-desktop" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.10.0"
-  sha256 arm:   "ec9b44f5d1e809690ad6de23e61a6b04d95df07a10e79ecb270a87a4ea8778fa",
-         intel: "5ddb1e988de1d7ce2cae90367f1956e1f63d1ad6b74a4043187520c6da263c25"
+  version "0.11.0"
+  sha256 arm:   "3551c214f73948e8ed6094094273c36e1f58fdafaf3b2277423573fbbfc18e01",
+         intel: "922c173996cd8b7ab94472a2d8a55c8933c2202b9d5e39dcb24a19af705f681b"
 
   url "https://github.com/ejb1123/teleport/releases/download/v#{version}/Teleport-#{version}-#{arch}.dmg"
   name "Teleport"
@@ -15,8 +15,9 @@ cask "teleport-desktop" do
     strategy :github_latest
   end
 
-  # The bundled Homebrew libraries from the macos-14 runner set the floor
-  # (tools/macos-app.sh copies their minos into LSMinimumSystemVersion).
+  # The floor is the app's LSMinimumSystemVersion, which tools/macos-app.sh
+  # copies from the binary: 14.0 with the release runners' Homebrew libraries.
+  # Check a release's Info.plist before lowering it.
   depends_on macos: :sonoma
 
   app "Teleport.app"
